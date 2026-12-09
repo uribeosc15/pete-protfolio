@@ -85,4 +85,4 @@ This full-page screenshot shows the final layout, color palette, portrait treatm
 | [`0fd9f82`](https://github.com/uribeosc15/pete-protfolio/commit/0fd9f82edb1d48496114299afb9f055ca765f894) | Update README.md |
 | [`08233f5`](https://github.com/uribeosc15/pete-protfolio/commit/08233f591139ef9bb267cb494c2e30a6e42fd4f5) | Initial commit |
 
-The commits above were already in the repository before the portfolio source files were added. The commit that adds the page will appear in the [complete GitHub history](https://github.com/uribeosc15/pete-protfolio/commits/main/). Add any additional Replit screenshots that document your own decisions or work process; the screenshot above documents the final page only.
+
