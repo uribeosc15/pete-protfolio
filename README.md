@@ -58,8 +58,7 @@ The background uses the required warm beige (`#eae2b7`). Text and the portrait b
 
 ## AI disclosure
 
-Replit Agent was the AI tool used for this project. It helped interpret the assignment, draft and revise the HTML and CSS, and write this README. This was useful for turning the written requirements into a working page and checking the implementation against the requested structure and styles. The assignment supplied the required text, images, and color values. No separate AI or color-picker tool was used. Add any other tools you personally used before submitting.
-
+Replit Agent was the AI tool used for this project. It helped interpret the assignment, revise the HTML and CSS, and write this README.
 ## Troubleshooting and learning reflection
 
 During this implementation, `index.html` was empty in the workspace, while the expected portrait and artwork files were present in the `images` folder. The page structure was filled in and the local image paths were checked. The HTML was parsed, and section links and image alternative text were checked as well. A formal W3C validation has not been completed.
