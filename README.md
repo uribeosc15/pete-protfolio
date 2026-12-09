@@ -58,7 +58,7 @@ The background uses the required warm beige (`#eae2b7`). Text and the portrait b
 
 ## AI disclosure
 
-Replit Agent was the AI tool used for this project. It helped interpret the assignment, draft and revise the HTML and CSS, and write this README. This was useful for turning the written requirements into a working page and checking the implementation against the requested structure and styles. The assignment supplied the required text, images, and color values. No separate AI or color-picker tool was used. Add any other tools you personally used before submitting.
+Replit Agent was the AI tool used for this project. It helped interpret the assignment, revise the HTML and CSS, and write this README. 
 
 ## Troubleshooting and learning reflection
 
@@ -87,4 +87,3 @@ This full-page screenshot shows the final layout, color palette, portrait treatm
 | [`0fd9f82`](https://github.com/uribeosc15/pete-protfolio/commit/0fd9f82edb1d48496114299afb9f055ca765f894) | Update README.md |
 | [`08233f5`](https://github.com/uribeosc15/pete-protfolio/commit/08233f591139ef9bb267cb494c2e30a6e42fd4f5) | Initial commit |
 
-The first listed commit added the portfolio source files. The [complete GitHub history](https://github.com/uribeosc15/pete-protfolio/commits/main/) includes any later commits. Add any additional Replit screenshots that document your own decisions or work process; the screenshot above documents the final page only.
