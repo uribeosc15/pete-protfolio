@@ -173,9 +173,16 @@ hr {
 }
 
 .site-footer {
-  padding: 16px 0 0;
-  border-top: 1px solid var(--rule);
+  padding: 0;
   font-size: 0.9rem;
+}
+
+.site-footer::before {
+  display: block;
+  width: min(100%, 600px);
+  margin: 0 auto 16px;
+  border-top: 1px solid var(--rule);
+  content: "";
 }
 
 .site-footer p {

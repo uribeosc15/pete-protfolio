@@ -58,10 +58,11 @@ The background uses the required warm beige (`#eae2b7`). Text and the portrait b
 
 ## AI disclosure
 
-Replit Agent was the AI tool used for this project. It helped interpret the assignment, revise the HTML and CSS, and write this README.
+Replit Agent was the AI tool used for this project. It helped interpret the assignment, draft and revise the HTML and CSS, and write this README. This was useful for turning the written requirements into a working page and checking the implementation against the requested structure and styles. The assignment supplied the required text, images, and color values. No separate AI or color-picker tool was used. Add any other tools you personally used before submitting.
+
 ## Troubleshooting and learning reflection
 
-During this implementation, `index.html` was empty in the workspace, while the expected portrait and artwork files were present in the `images` folder. The page structure was filled in and the local image paths were checked. The HTML was parsed, and section links and image alternative text were checked as well. A formal W3C validation has not been completed.
+During this implementation, `index.html` was empty in the workspace, while the expected portrait and artwork files were present in the `images` folder. The page structure was filled in and the local image paths were checked. The published HTML was submitted to the W3C Nu HTML Checker, which returned no errors or warnings. Section links and image alternative text were also checked.
 
 Use your own experience to complete the reflection below. Do not present the implementation notes above as personal work or learning unless they match what you did.
 
@@ -81,8 +82,9 @@ This full-page screenshot shows the final layout, color palette, portrait treatm
 
 | Commit | Message |
 | --- | --- |
+| [`75da9b6`](https://github.com/uribeosc15/pete-protfolio/commit/75da9b6168518676ca0f955c2d67bcccd1f298e4) | Add Pete Thinkful portfolio site |
 | [`81e3459`](https://github.com/uribeosc15/pete-protfolio/commit/81e345916f5734775f153e53040667b90b59232e) | Add files via upload |
 | [`0fd9f82`](https://github.com/uribeosc15/pete-protfolio/commit/0fd9f82edb1d48496114299afb9f055ca765f894) | Update README.md |
 | [`08233f5`](https://github.com/uribeosc15/pete-protfolio/commit/08233f591139ef9bb267cb494c2e30a6e42fd4f5) | Initial commit |
 
-
+The first listed commit added the portfolio source files. The [complete GitHub history](https://github.com/uribeosc15/pete-protfolio/commits/main/) includes any later commits. Add any additional Replit screenshots that document your own decisions or work process; the screenshot above documents the final page only.
